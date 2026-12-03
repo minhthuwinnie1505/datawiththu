@@ -19,7 +19,7 @@ A bilingual personal portfolio and research space connecting data analytics, sof
 - `js/language.js` — Persistent English/Vietnamese switcher
 - `js/main.js` — Mobile navigation and shared interactions
 - `assets/hr-analytics/` — Aggregate project visualisations
-- `assets/documents/Minh-Thu-Nguyen-Tran-CV.pdf` — Downloadable CV supplied for this portfolio
+- `assets/images/` — Portfolio imagery
 
 ## Run locally
 
@@ -28,22 +28,20 @@ No build tools, dependencies, or backend are required. Open `index.html` in a br
 ## Publish to GitHub Pages
 
 1. Review the personal details and links in the HTML files.
-2. Commit the contents of this folder to the root of `ntmthu22/datawiththu`.
+2. Commit the contents of this repository to the root of the repository.
 3. In GitHub, open **Settings → Pages**.
 4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-5. After deployment, verify `https://ntmthu22.github.io/datawiththu/`.
+5. After deployment, verify the published site.
 
-All internal page and asset paths are relative, so the site is compatible with the `/datawiththu/` project path.
+All internal page and asset paths are relative, so the site is compatible with a GitHub Pages project path.
 
 ## Before publishing
 
 - Confirm the public email address and add a LinkedIn URL when ready.
-- The supplied CV PDF is linked from Home and About. Review whether you want your phone number and CV publicly accessible before publishing.
 - Verify project descriptions, dates, individual contributions, and repository visibility.
 - Add Power BI report links only after reviewing public sharing and data privacy settings.
 - Do not publish employee-level risk scores, individual watchlists, credentials, API keys, or private information.
 - Add certificates and coursework only after verifying their names and completion status.
-- IELTS Academic overall 6.5 is shown based on the supplied CV; no test date was provided.
 
 ## Content accuracy
 
@@ -55,6 +53,6 @@ The HR Analytics case study retains aggregate visualisations only. Its public-fa
 
 HTML5 · CSS3 · Vanilla JavaScript · GitHub Pages
 
-## CV-based profile updates
+## Profile updates
 
-The About, Education, and Other Experience pages were updated using the supplied CV and personal statement. The tutor-management initiative is explicitly labelled concept-stage. No specific project repository URLs or LinkedIn URL were invented; add those when confirmed. The personal statement itself is not published as a public website document.
+The About, Education, and Other Experience pages reflect the supplied profile materials. The tutor-management initiative is explicitly labelled concept-stage. No specific project repository URLs or LinkedIn URL were invented; add those when confirmed.
